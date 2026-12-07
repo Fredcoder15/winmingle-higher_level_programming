@@ -1,3 +1,4 @@
 #!/usr/bin/python3
-for number in range(0,99):
+"""Prints numbers in hexadecimal base"""
+for number in range(0,100):
     print("{} = {}".format(number, hex(number)))
