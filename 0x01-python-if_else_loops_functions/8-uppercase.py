@@ -1,4 +1,7 @@
 #!/usr/bin/python3
+"""Converts words to uppercase"""
+
+
 def uppercase(str):
     for char in str:
         if ord(char) >= 97 and ord(char) <= 122:
